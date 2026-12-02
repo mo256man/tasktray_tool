@@ -1,0 +1,26 @@
+{
+  "screenshot_dir": "",
+  "file_name_format": "Screenshot_%Y%m%d_%H%M%S_{ms}.png",
+  "layouts": [
+    {
+      "name": "左右",
+      "monitor2": "left"
+    },
+    {
+      "name": "上下",
+      "monitor2": "top"
+    }
+  ],
+  "resolutions": [
+    {
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "current_layout": "左右",
+  "current_resolution": "1920x1080"
+}
